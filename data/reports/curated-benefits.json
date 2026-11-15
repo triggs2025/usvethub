@@ -2,12 +2,12 @@
   "status": "ok",
   "reason": null,
   "published": true,
-  "unchanged": true,
+  "unchanged": false,
   "recordCount": 224,
   "previousCount": 224,
   "rejected": [],
-  "startedAt": "2026-11-13T14:29:12.185Z",
-  "finishedAt": "2026-11-13T14:29:12.283Z",
+  "startedAt": "2026-11-15T09:05:28.219Z",
+  "finishedAt": "2026-11-15T09:05:28.290Z",
   "requestsUsed": 0,
   "sourceId": "curated-benefits",
   "log": [
@@ -70,6 +70,6 @@
     "[curated-benefits] wv.json: 2 record(s)",
     "[curated-benefits] wy.json: 1 record(s)",
     "[curated-benefits] 224 curated benefit(s) from 58 file(s)",
-    "[curated-benefits] published 224 record(s) to .\\data\\published\\benefits\\curated-benefits.json"
+    "[curated-benefits] published 224 record(s) to ./data/published/benefits/curated-benefits.json"
   ]
 }
